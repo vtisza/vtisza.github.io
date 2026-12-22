@@ -93,7 +93,12 @@ h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--accent);padding-righ
 
 
 /* sections */
-section{padding:clamp(72px,11vw,136px) 0;position:relative}
+main > section:not(.hero){
+  position:relative;
+  padding:clamp(48px,7vw,96px) 0;
+  border-top:1px solid var(--line);
+}
+main > section:nth-of-type(even){background:var(--bg-2)}
 .kicker{display:inline-flex;align-items:center;gap:10px;color:var(--accent);margin-bottom:18px}
 .kicker::before{content:"";width:18px;height:1px;background:currentColor}
 h2{font-size:clamp(32px,4.6vw,54px);line-height:1.02;letter-spacing:-.045em;font-weight:600;max-width:18ch}
@@ -114,6 +119,8 @@ h2 .serif{font-weight:400;color:var(--text-2)}
 .tile{border-top:1px solid var(--line-2);padding:24px 0}
 .tile h3{font-size:clamp(21px,2vw,25px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-bottom:10px}
 .tile p{color:var(--text-2);font-size:15.5px;position:relative}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{padding:3px 9px;border:1px solid var(--line-2);border-radius:999px;color:var(--text-2);font-size:12px}
 
 /* projects */
 .proj{display:grid;gap:14px}
@@ -185,7 +192,7 @@ h2 .serif{font-weight:400;color:var(--text-2)}
 
 
 /* contact */
-.cbox{border-top:1px solid var(--line-2);padding-top:clamp(36px,6vw,64px)}
+
 .cbox p{color:var(--text-2);max-width:48ch;margin:14px 0 24px;font-size:17px}
 .mail{display:inline-block;margin-top:26px;font-family:var(--mono);font-size:14px;color:var(--text-2);border-bottom:1px solid var(--line-2);padding-bottom:3px}
 .mail:hover{color:var(--accent);border-color:var(--accent)}
