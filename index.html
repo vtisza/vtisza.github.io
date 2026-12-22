@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.tisza.dev/">
 <meta property="og:title" content="Viktor Tisza — AI leader, founder, speaker">
-<meta property="og:description" content="AI that works in the real world, and the teams that build it.">
+<meta property="og:description" content="I lead AI research and engineering teams and build side projects in forecasting, chess and machine learning.">
 <meta property="og:image" content="https://www.tisza.dev/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0b0d">
@@ -28,7 +28,6 @@
   --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
   --text:#f2f1ee; --text-2:#a3a4a8; --text-3:#6c6e74;
   --accent:#ff5b2e; --accent-2:#ff8a63; --accent-soft:rgba(255,91,46,.14);
-  --glass:rgba(20,22,26,.6);
   --sans:"Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono:"Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --serif:"Instrument Serif", Georgia, serif;
@@ -40,7 +39,6 @@
   --line:rgba(10,11,13,.08); --line-2:rgba(10,11,13,.16);
   --text:#0d0e10; --text-2:#55575c; --text-3:#8b8d92;
   --accent:#e9471b; --accent-2:#c93a12; --accent-soft:rgba(233,71,27,.10);
-  --glass:rgba(255,255,255,.7);
   color-scheme:light;
 }
 @media (prefers-color-scheme: light){
@@ -49,7 +47,6 @@
     --line:rgba(10,11,13,.08); --line-2:rgba(10,11,13,.16);
     --text:#0d0e10; --text-2:#55575c; --text-3:#8b8d92;
     --accent:#e9471b; --accent-2:#c93a12; --accent-soft:rgba(233,71,27,.10);
-    --glass:rgba(255,255,255,.7);
     color-scheme:light;
   }
 }
@@ -65,10 +62,6 @@ a{color:inherit;text-decoration:none}
 .accent{color:var(--accent)}
 .t2{color:var(--text-2)}
 
-.glow{position:absolute;pointer-events:none;border-radius:50%;filter:blur(90px);z-index:0}
-.grid-bg{position:absolute;inset:0;pointer-events:none;z-index:0;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
 
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:60;padding-top:env(safe-area-inset-top);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
@@ -99,13 +92,8 @@ a{color:inherit;text-decoration:none}
 .hero{position:relative;padding:calc(116px + env(safe-area-inset-top)) 0 40px;overflow:hidden}
 .hero .wrap{position:relative;z-index:1}
 .hero .top{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px);align-items:center}
-.status{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 10px;border:1px solid var(--line-2);border-radius:999px;background:var(--glass);backdrop-filter:blur(8px);font-size:13.5px;color:var(--text-2);margin-bottom:26px}
-.status i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.16)}
-h1{font-size:clamp(46px,8.2vw,104px);line-height:.95;letter-spacing:-.055em;font-weight:600;margin-bottom:24px}
+h1{font-size:clamp(46px,7vw,88px);line-height:.95;letter-spacing:-.055em;font-weight:600;margin-bottom:24px}
 h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--accent);padding-right:.04em}
-.role{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.role span{font-size:14px;padding:7px 13px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--text)}
-.role span b{color:var(--accent);font-weight:500}
 .lede{font-size:clamp(18px,2vw,21px);line-height:1.5;color:var(--text-2);max-width:36ch;margin-bottom:32px;letter-spacing:-.01em}
 .lede strong{color:var(--text);font-weight:500}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
@@ -117,54 +105,23 @@ h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--accent);padding-righ
 .btn-s{border:1px solid var(--line-2);color:var(--text)}
 .btn-s:hover{background:var(--surface);transform:translateY(-2px)}
 
-.photo{position:relative;justify-self:end;width:100%;max-width:440px}
-.photo .frame{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line-2);background:var(--surface)}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transform:scale(1.03);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.photo:hover img{transform:scale(1)}
-.photo .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.5))}
-.float{position:absolute;z-index:2;background:var(--glass);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line-2);border-radius:16px;padding:14px 16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
-.float .mono{color:var(--text-3);font-size:10.5px}
-.f1{left:-28px;bottom:28px;width:230px;animation:bob 6s ease-in-out infinite}
-.f1 .v{display:flex;align-items:baseline;gap:8px;margin-top:4px}
-.f1 .v b{font-size:28px;font-weight:600;letter-spacing:-.03em}
-.f1 svg{width:100%;height:40px;margin-top:6px;display:block}
-.f2{right:-18px;top:30px;display:flex;align-items:center;gap:10px;animation:bob 7s ease-in-out -2s infinite}
-.f2 .ic{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
-.f2 .ic svg{width:18px;height:18px}
-.f2 b{display:block;font-size:14px;font-weight:600;line-height:1.2}
-.f2 small{color:var(--text-2);font-size:12px}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.photo{position:relative;justify-self:end;width:100%;max-width:360px}
+.photo .frame{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;border:1px solid var(--line-2);background:var(--surface)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
 @media (max-width:900px){
   .hero{padding-top:calc(84px + env(safe-area-inset-top))}
   .hero .top{grid-template-columns:1fr}
-  .photo{justify-self:stretch;max-width:none;order:-1}
-  .photo .frame{aspect-ratio:1/1;border-radius:24px}
-  .f1{left:12px;bottom:12px;width:auto;padding:10px 14px}
-  .f1 svg{display:none}
-  .f1 .v{margin-top:2px}
-  .f1 .v b{font-size:22px}
+  .photo{justify-self:start;max-width:min(100%,320px)}
   .photo img{object-position:50% 22%}
-  .f2{right:12px;top:12px;padding:10px 12px}
 }
 
 
-/* marquee */
-.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;position:relative;padding:20px 0;background:var(--bg-2);margin-top:clamp(48px,7vw,80px)}
-.marquee .track{display:flex;gap:48px;width:max-content;animation:scroll 46s linear infinite}
-.marquee:hover .track{animation-play-state:paused}
-.marquee .it{display:flex;align-items:center;gap:12px;white-space:nowrap;font-size:15px;color:var(--text-2)}
-.marquee .it b{color:var(--text);font-weight:500}
-.marquee .it::before{content:"";width:6px;height:6px;border-radius:1.5px;background:var(--accent);transform:rotate(45deg)}
-.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:60px;z-index:1;pointer-events:none}
-.marquee::before{left:0;background:linear-gradient(90deg,var(--bg-2),transparent)}
-.marquee::after{right:0;background:linear-gradient(-90deg,var(--bg-2),transparent)}
-@keyframes scroll{to{transform:translateX(-50%)}}
 
 /* sections */
 section{padding:clamp(72px,11vw,136px) 0;position:relative}
 .kicker{display:inline-flex;align-items:center;gap:10px;color:var(--accent);margin-bottom:18px}
 .kicker::before{content:"";width:18px;height:1px;background:currentColor}
-h2{font-size:clamp(34px,5.4vw,64px);line-height:1.02;letter-spacing:-.045em;font-weight:600;max-width:18ch}
+h2{font-size:clamp(32px,4.6vw,54px);line-height:1.02;letter-spacing:-.045em;font-weight:600;max-width:18ch}
 h2 .serif{font-weight:400;color:var(--text-2)}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;margin-bottom:clamp(32px,5vw,56px);flex-wrap:wrap}
 .head p{max-width:40ch;color:var(--text-2);font-size:17px}
@@ -177,18 +134,11 @@ h2 .serif{font-weight:400;color:var(--text-2)}
 @media (max-width:820px){.split{grid-template-columns:1fr}}
 
 /* bento */
-.bento{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bento{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,6vw,80px)}
 @media (max-width:640px){.bento{grid-template-columns:1fr}}
-.tile{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,2.6vw,32px);overflow:hidden;transition:border-color .3s,transform .4s cubic-bezier(.2,.7,.2,1)}
-.tile:hover{border-color:var(--line-2);transform:translateY(-3px)}
-.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),var(--accent-soft),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
-.tile:hover::before{opacity:1}
-.tile .ic{width:44px;height:44px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);margin-bottom:26px}
-.tile .ic svg{width:20px;height:20px}
+.tile{border-top:1px solid var(--line-2);padding:24px 0}
 .tile h3{font-size:clamp(21px,2vw,25px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-bottom:10px}
 .tile p{color:var(--text-2);font-size:15.5px;position:relative}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
-.tags span{font-family:var(--mono);font-size:11px;padding:5px 9px;border-radius:7px;background:var(--surface-2);border:1px solid var(--line);color:var(--text-2)}
 
 /* projects */
 .proj{display:grid;gap:14px}
@@ -248,8 +198,6 @@ h2 .serif{font-weight:400;color:var(--text-2)}
 /* speaking */
 .talk{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
 .stage{position:relative;border-radius:24px;overflow:hidden;background:var(--surface);border:1px solid var(--line);padding:clamp(24px,3.6vw,44px);display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
-.stage .ring{position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:1px solid var(--line-2)}
-.stage .ring.r2{right:-60px;top:-60px;width:260px;height:260px;border:30px solid var(--accent-soft)}
 .stage .when{display:flex;gap:10px;align-items:center;color:var(--text-2);position:relative}
 .stage h3{font-size:clamp(28px,3.4vw,42px);font-weight:600;letter-spacing:-.045em;line-height:1.05;margin:56px 0 12px;position:relative;max-width:14ch}
 .stage p{color:var(--text-2);position:relative;max-width:46ch}
@@ -262,11 +210,8 @@ h2 .serif{font-weight:400;color:var(--text-2)}
 
 
 /* contact */
-.cbox{position:relative;border-radius:32px;overflow:hidden;background:var(--surface);border:1px solid var(--line);padding:clamp(44px,7vw,96px) clamp(20px,6vw,80px);text-align:center}
-.cbox h2{margin:0 auto 18px;font-size:clamp(40px,7.4vw,92px);max-width:12ch;line-height:.98}
-.cbox h2 .serif{color:var(--accent)}
-.cbox p{color:var(--text-2);max-width:44ch;margin:0 auto 32px;font-size:17px}
-.cbox .ctas{justify-content:center}
+.cbox{border-top:1px solid var(--line-2);padding-top:clamp(36px,6vw,64px)}
+.cbox p{color:var(--text-2);max-width:48ch;margin:14px 0 24px;font-size:17px}
 .mail{display:inline-block;margin-top:26px;font-family:var(--mono);font-size:14px;color:var(--text-2);border-bottom:1px solid var(--line-2);padding-bottom:3px}
 .mail:hover{color:var(--accent);border-color:var(--accent)}
 footer{padding:28px 0 calc(36px + env(safe-area-inset-bottom));color:var(--text-3);font-size:14px}
@@ -338,20 +283,13 @@ footer a:hover{color:var(--text)}
 
 <main id="main">
 <section class="hero" id="top">
-  <div class="grid-bg"></div>
-  <div class="glow" style="width:520px;height:520px;background:var(--accent);opacity:.13;right:-140px;top:-160px"></div>
   <div class="wrap">
     <div class="top">
       <div>
-        <h1 class="rv d1">AI that works <span class="serif">in the real world.</span></h1>
-        <div class="role rv d2">
-          <span>AI Research &amp; Engineering leader</span>
-          <span>Founder · <b>exited</b></span>
-          <span>Conference speaker</span>
-        </div>
-        <p class="lede rv d3">I'm <strong>Viktor Tisza</strong>. For 15+ years I've turned machine learning into products and businesses, and built the teams that ship them.</p>
+        <h1 class="rv d1">Hi, I’m <span class="serif">Viktor Tisza.</span></h1>
+        <p class="lede rv d3">I lead AI research and engineering teams. On the side, I’ve built a model for Hungarian elections, a chess engine, and a classifier for 142 varieties of chili pepper.</p>
         <div class="ctas rv d4">
-          <a class="btn btn-p" href="#contact">Work with me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+          <a class="btn btn-p" href="#contact">Get in touch <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
           <a class="btn btn-s" href="#projects">See projects</a>
         </div>
       </div>
@@ -359,46 +297,19 @@ footer a:hover{color:var(--text)}
         <div class="frame">
           <picture><source srcset="img/viktor.webp" type="image/webp"><img src="img/viktor.jpg" alt="Viktor Tisza" width="960" height="960" fetchpriority="high"></picture>
         </div>
-        <div class="float f2">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-          <div><b>Startup exit</b><small>Acquired by a US firm</small></div>
-        </div>
-        <div class="float f1">
-          <div class="mono">Kronikas · open source</div>
-          <div class="v"><b>3</b><span class="t2" style="font-size:13px">continents forecasting elections</span></div>
-          <svg viewBox="0 0 200 42" preserveAspectRatio="none" id="spark" aria-hidden="true"></svg>
-        </div>
       </div>
-    </div>
-  </div>
-
-  <div class="marquee" aria-label="Roles and affiliations">
-    <div class="track">
-      <div class="it"><b>AI Leader</b> Research &amp; Engineering</div>
-      <div class="it"><b>Co-founder &amp; Chief AI Officer</b> OneAdvisor.ai, acquired</div>
-      <div class="it"><b>AI Advisory Board</b> Eulytix</div>
-      <div class="it"><b>Speaker</b> Compass AI &amp; Tech Summit 2026</div>
-      <div class="it"><b>Open-source author</b> Kronikas</div>
-      <div class="it"><b>Alumnus</b> Corvinus University of Budapest</div>
-      <div class="it" aria-hidden="true"><b>AI Leader</b> Research &amp; Engineering</div>
-      <div class="it" aria-hidden="true"><b>Co-founder &amp; Chief AI Officer</b> OneAdvisor.ai, acquired</div>
-      <div class="it" aria-hidden="true"><b>AI Advisory Board</b> Eulytix</div>
-      <div class="it" aria-hidden="true"><b>Speaker</b> Compass AI &amp; Tech Summit 2026</div>
-      <div class="it" aria-hidden="true"><b>Open-source author</b> Kronikas</div>
-      <div class="it" aria-hidden="true"><b>Alumnus</b> Corvinus University of Budapest</div>
     </div>
   </div>
 </section>
 
 <section id="about">
   <div class="wrap">
-    <div class="kicker mono rv">About</div>
     <div class="split">
-      <h2 class="rv d1">Scientist, engineer <span class="serif">and founder.</span></h2>
+      <h2 class="rv d1">A bit about me</h2>
       <div>
-        <p class="big rv d1">The hard part of AI is rarely the model. It's the evaluation, the data, the people, and <em>the decision the model is meant to change.</em></p>
-        <p class="t2 rv d2" style="margin-top:24px">Today I lead <strong>AI Research and AI Engineering</strong>, taking generative AI from experiments to products customers depend on. Before that I spent years where models meet money: <strong>quantitative research, insurance, retail and enterprise software.</strong></p>
-        <p class="t2 rv d3">I co-founded OneAdvisor.ai and served as Chief AI Officer through its acquisition by a US firm. I advise startups, speak at conferences, and still write code.</p>
+        <p class="big rv d1">I studied at Corvinus University of Budapest and have spent more than 15 years working in machine learning.</p>
+        <p class="t2 rv d2" style="margin-top:24px">My work has taken me through quantitative research, insurance, retail and enterprise software. These days I lead teams that build and evaluate generative AI products.</p>
+        <p class="t2 rv d3">I co-founded OneAdvisor.ai and served as Chief AI Officer through its acquisition by a US firm. I sit on the AI Advisory Board at Eulytix, speak at conferences, and still write code.</p>
       </div>
     </div>
   </div>
@@ -407,32 +318,27 @@ footer a:hover{color:var(--text)}
 <section id="expertise" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div><div class="kicker mono rv">Expertise</div><h2 class="rv d1">Depth across <span class="serif">the whole stack.</span></h2></div>
-      <p class="rv d2">From Bayesian models to LLM agents to the operating model that gets them shipped.</p>
+      <div><h2 class="rv d1">What I work on</h2></div>
     </div>
     <div class="bento">
       <div class="tile rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9.5 9.5h5v5h-5zM9 2v3M15 2v3M9 19v3M15 19v3M19 9h3M19 15h3M2 9h3M2 15h3"/></svg></div>
         <h3>Generative AI in production</h3>
         <p>LLM agents, retrieval and tool use, built with the evaluation pipelines and observability that make them safe to put in front of customers.</p>
         <div class="tags"><span>Agents</span><span>RAG</span><span>Evals</span><span>Observability</span><span>MCP</span><span>Tool use</span></div>
       </div>
       <div class="tile rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 20h18"/><path d="M4 18c3-8 5-11 8-11s5 3 8 11"/><path d="M12 7v13" stroke-dasharray="2 3"/></svg></div>
         <h3>ML &amp; data science</h3>
         <p>Bayesian modelling, forecasting, deep learning and classical ML, chosen for the problem.</p>
         <div class="tags"><span>PyMC</span><span>Forecasting</span><span>Vision</span></div>
       </div>
       <div class="tile rv d1">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5"/></svg></div>
         <h3>Building AI teams</h3>
         <p>Hiring, growing and running research and engineering teams that ship together.</p>
         <div class="tags"><span>Org design</span><span>Hiring</span><span>Coaching</span></div>
       </div>
       <div class="tile rv d2">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></div>
         <h3>AI strategy &amp; advisory</h3>
-        <p>Taking organisations from pilots to measurable impact. AI Advisory Board member at Eulytix.</p>
+        <p>I advise teams on which AI projects to pursue and how to measure whether they’re working.</p>
         <div class="tags"><span>Roadmaps</span><span>Governance</span><span>Advisory</span></div>
       </div>
     </div>
@@ -442,8 +348,7 @@ footer a:hover{color:var(--text)}
 <section id="projects" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div><div class="kicker mono rv">Projects</div><h2 class="rv d1">Side projects <span class="serif">the world now uses.</span></h2></div>
-      <p class="rv d2">Built in my own time to stay hands-on. Some grew far beyond that.</p>
+      <div><h2 class="rv d1">Side projects</h2></div>
     </div>
     <div class="proj">
       <article class="feat rv">
@@ -452,7 +357,7 @@ footer a:hover{color:var(--text)}
           <h3>Kronikas</h3>
           <div class="sub">Election forecasts that show the full range of outcomes.</div>
           <p>A hierarchical Bayesian model that turns opinion polls into probabilities: each party's likely vote share, the plausible range, and the chance of finishing first. It learns every pollster's lean, and says plainly what polls can't tell you.</p>
-          <p>Built for Hungary, <strong>now forecasting elections around the world.</strong></p>
+          <p>I first built Kronikas for Hungary. It now powers forecasts across three continents.</p>
           <div class="reach"><span><i></i>Europe</span><span><i></i>Latin America</span><span><i></i>Middle East</span></div>
           <div class="lnks">
             <a class="lnk" href="https://kronikas.eu" target="_blank" rel="noopener">kronikas.eu <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -472,7 +377,7 @@ footer a:hover{color:var(--text)}
             <span class="badge">Live forecasts</span>
             <h3>SzázKilencvenKilenc</h3>
             <div class="sub">Data-driven Hungarian election forecasting.</div>
-            <p>Named after the 199 seats of Hungary's parliament. An independent forecast published in Hungarian and English through the 2026 election, with Kronikas running underneath.</p>
+            <p>I used Kronikas to publish forecasts in Hungarian and English through the 2026 election. The name comes from the 199 seats in Hungary’s parliament.</p>
             <div class="lnks"><a class="lnk" href="https://www.szazkilencvenkilenc.hu" target="_blank" rel="noopener">szazkilencvenkilenc.hu <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
           </div>
         </article>
@@ -505,7 +410,7 @@ footer a:hover{color:var(--text)}
             <span class="badge">Machine learning · chess</span>
             <h3>Tiny Grandmaster</h3>
             <div class="sub">A small chess model that plays without search.</div>
-            <p>Trained on Lichess games, the model scores every legal move and plays the highest-ranked one.</p>
+            <p>I trained a model on Lichess games to see how it would play by scoring each legal move and picking the highest-ranked one.</p>
             <div class="lnks">
               <a class="lnk" href="https://github.com/vtisza/tinygrandmaster" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
             </div>
@@ -529,12 +434,11 @@ footer a:hover{color:var(--text)}
 <section id="speaking" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div><div class="kicker mono rv">Speaking</div><h2 class="rv d1">On stage, <span class="serif">what actually worked.</span></h2></div>
+      <div><h2 class="rv d1">Talks and workshops</h2></div>
       <p class="rv d2">Keynotes, panels and workshops, in English and Hungarian.</p>
     </div>
     <div class="talk">
       <div class="stage rv">
-        <span class="ring"></span><span class="ring r2"></span>
         <div class="when mono"><span class="accent">●</span> 2026 · Budapest</div>
         <div>
           <h3>Compass AI &amp; Tech Summit</h3>
@@ -558,12 +462,9 @@ footer a:hover{color:var(--text)}
 <section class="contact" id="contact" style="padding-top:0;padding-bottom:40px">
   <div class="wrap">
     <div class="cbox rv">
-      <div class="grid-bg" style="mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 20%,transparent 75%)"></div>
-      <div class="glow" style="width:420px;height:420px;background:var(--accent);opacity:.14;left:50%;top:60%;transform:translate(-50%,-50%)"></div>
       <div style="position:relative">
-        <div class="kicker mono">Contact</div>
-        <h2>Let's build <span class="serif">something real.</span></h2>
-        <p>Leadership roles, advisory work, speaking invitations, or a hard modelling problem. I read everything.</p>
+        <h2>Get in touch</h2>
+        <p>You can email me about AI leadership, advisory work, speaking invitations, or a modelling problem you’re working on.</p>
         <div class="ctas">
           <a class="btn btn-p" href="mailto:vtisza@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
           <a class="btn btn-s" href="https://www.linkedin.com/in/viktor-tisza/" target="_blank" rel="noopener">LinkedIn</a>
@@ -687,18 +588,9 @@ footer a:hover{color:var(--text)}
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.1, rootMargin:'0px 0px -30px 0px'});
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
-  document.querySelectorAll('.tile').forEach(t => t.addEventListener('pointermove', e => {
-    const r = t.getBoundingClientRect(); t.style.setProperty('--mx', (e.clientX-r.left)+'px'); t.style.setProperty('--my', (e.clientY-r.top)+'px'); }));
-
   const rng = s => () => (s = (s*16807) % 2147483647, (s-1)/2147483646);
   const gauss = r => { let u=0,v=0; while(!u) u=r(); while(!v) v=r(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
   const series = (seed,n,starts,vol=.006) => { const r=rng(seed); return starts.map(s0=>{let v=s0,a=[];for(let i=0;i<n;i++){v+=gauss(r)*vol;a.push(v)}return a}); };
-
-  (() => { const s = document.getElementById('spark'); const [a] = series(11,48,[.5],.03);
-    const mn=Math.min(...a), mx=Math.max(...a); const pts=a.map((v,i)=>[i/(a.length-1)*200, 38-(v-mn)/(mx-mn)*32]);
-    const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+','+p[1].toFixed(1)).join('');
-    s.innerHTML=`<defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--accent);stop-opacity:.35"/><stop offset="1" style="stop-color:var(--accent);stop-opacity:0"/></linearGradient></defs>
-      <path d="${d}L200,42L0,42Z" fill="url(#sg)"/><path d="${d}" fill="none" style="stroke:var(--accent)" stroke-width="1.8" stroke-linejoin="round"/>`; })();
 
   const svg = document.getElementById('vizsvg'), VN = 80, vs = series(23, VN, [0.44, 0.36, 0.13]);
   function drawViz(animate){
