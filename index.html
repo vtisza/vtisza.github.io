@@ -349,6 +349,7 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <div class="head">
       <div><h2 class="rv d1">Side projects</h2></div>
+      <p class="rv d2">I build AI and data tools for the public good. My projects make rehabilitation materials easier to access, help Hungarian workplaces adopt AI, and make election forecasting more transparent.</p>
     </div>
     <div class="proj">
       <article class="feat rv">
@@ -357,7 +358,7 @@ footer a:hover{color:var(--text)}
           <h3>Kronikas</h3>
           <div class="sub">Election forecasts that show the full range of outcomes.</div>
           <p>A hierarchical Bayesian model that turns opinion polls into probabilities: each party's likely vote share, the plausible range, and the chance of finishing first. It learns every pollster's lean, and says plainly what polls can't tell you.</p>
-          <p>I first built Kronikas for Hungary. It now powers forecasts across three continents.</p>
+          <p>I started Kronikas in Hungary as a transparency initiative. The model is open source so anyone can inspect how the forecasts are made. It now powers forecasts across three continents.</p>
           <div class="reach"><span><i></i>Europe</span><span><i></i>Latin America</span><span><i></i>Middle East</span></div>
           <div class="lnks">
             <a class="lnk" href="https://kronikas.eu" target="_blank" rel="noopener">kronikas.eu <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -372,6 +373,29 @@ footer a:hover{color:var(--text)}
 
       <div class="pgrid">
         <article class="pc rv">
+          <div class="art"><img src="img/draw-again.png" width="480" height="320" alt="" loading="lazy" style="max-width:85%;height:auto;max-height:172px;object-fit:contain"></div>
+          <div class="body">
+            <span class="badge">AI-assisted · Free resource</span>
+            <h3>Draw Again</h3>
+            <div class="sub">Free printable exercises for drawing with both hands.</div>
+            <p>I used AI to help build Draw Again, a multilingual workbook generator for people who want to practice alongside professional rehabilitation.</p>
+            <div class="lnks"><a class="lnk" href="https://drawagain.com/" target="_blank" rel="noopener">drawagain.com <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
+          </div>
+        </article>
+        <article class="pc rv">
+          <div class="art"><img src="img/iroda-bench.svg" width="100" height="100" alt="" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">Open source · AI benchmark</span>
+            <h3>Iroda Bench</h3>
+            <div class="sub">A benchmark for AI in Hungarian office work.</div>
+            <p>I built Iroda Bench as an open-source benchmark to help Hungarian workplaces decide where AI can be useful. It tests how well models and agents look up invoices, follow up on quotes, and handle other office tasks in Hungarian.</p>
+            <div class="lnks">
+              <a class="lnk" href="https://www.irodabench.hu/" target="_blank" rel="noopener">irodabench.hu <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+              <a class="lnk" href="https://github.com/iroda-bench/iroda-bench" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="pc rv">
           <div class="art"><svg id="seats" viewBox="0 0 240 124" aria-hidden="true"></svg></div>
           <div class="body">
             <span class="badge">Live forecasts</span>
@@ -379,6 +403,18 @@ footer a:hover{color:var(--text)}
             <div class="sub">Data-driven Hungarian election forecasting.</div>
             <p>I used Kronikas to publish forecasts in Hungarian and English through the 2026 election. The name comes from the 199 seats in Hungary’s parliament.</p>
             <div class="lnks"><a class="lnk" href="https://www.szazkilencvenkilenc.hu" target="_blank" rel="noopener">szazkilencvenkilenc.hu <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
+          </div>
+        </article>
+        <article class="pc rv">
+          <div class="art"><img src="img/tiny-grandmaster.svg" width="100" height="100" alt="" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">Machine learning · chess</span>
+            <h3>Tiny Grandmaster</h3>
+            <div class="sub">A chess model under 1 MB that plays without search.</div>
+            <p>I started with supervised pretraining, then trained the model with reinforcement learning through self-play. It scores each legal move and picks the highest-ranked one.</p>
+            <div class="lnks">
+              <a class="lnk" href="https://github.com/vtisza/tinygrandmaster" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+            </div>
           </div>
         </article>
         <article class="pc rv d1">
@@ -389,31 +425,6 @@ footer a:hover{color:var(--text)}
             <div class="sub">A satirical strategy card game.</div>
             <p>Sixteen years of Hungarian politics in 162 cards and four factions. Designed with AI as a creative partner, then balanced by AI players over 300,000 simulated games.</p>
             <div class="lnks"><a class="lnk" href="https://www.tisza.dev/ketharmad/K%C3%A9tharmad.html" target="_blank" rel="noopener">Explore the game <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
-          </div>
-        </article>
-        <article class="pc rv">
-          <div class="art"><img src="img/iroda-bench.svg" width="100" height="100" alt="" loading="lazy"></div>
-          <div class="body">
-            <span class="badge">Open source · AI benchmark</span>
-            <h3>Iroda Bench</h3>
-            <div class="sub">A benchmark for AI in Hungarian office work.</div>
-            <p>Tests how well language models and agents look up invoices, follow up on quotes, and handle other business tasks in Hungarian.</p>
-            <div class="lnks">
-              <a class="lnk" href="https://www.irodabench.hu/" target="_blank" rel="noopener">irodabench.hu <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-              <a class="lnk" href="https://github.com/iroda-bench/iroda-bench" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-            </div>
-          </div>
-        </article>
-        <article class="pc rv">
-          <div class="art"><img src="img/tiny-grandmaster.svg" width="100" height="100" alt="" loading="lazy"></div>
-          <div class="body">
-            <span class="badge">Machine learning · chess</span>
-            <h3>Tiny Grandmaster</h3>
-            <div class="sub">A small chess model that plays without search.</div>
-            <p>I trained a model on Lichess games to see how it would play by scoring each legal move and picking the highest-ranked one.</p>
-            <div class="lnks">
-              <a class="lnk" href="https://github.com/vtisza/tinygrandmaster" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-            </div>
           </div>
         </article>
       </div>
