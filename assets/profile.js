@@ -89,9 +89,28 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.1, rootMargin:'0px 0px -30px 0px'});
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
+  // highlight the menu link for the section in view
+  const links = [...document.querySelectorAll('.links-d a')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    const link = links.find(a => a.hash === '#' + e.target.id);
+    if (!link) return;
+    link.classList.toggle('on', e.isIntersecting);
+    if (e.isIntersecting) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+  }), {rootMargin:'-25% 0px -74% 0px'});
+  document.querySelectorAll('main > section[id]').forEach(el => spy.observe(el));
+
   const rng = s => () => (s = (s*16807) % 2147483647, (s-1)/2147483646);
   const gauss = r => { let u=0,v=0; while(!u) u=r(); while(!v) v=r(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
   const series = (seed,n,starts,vol=.006) => { const r=rng(seed); return starts.map(s0=>{let v=s0,a=[];for(let i=0;i<n;i++){v+=gauss(r)*vol;a.push(v)}return a}); };
+
+  // hero motif: past values on the left, a widening forecast band on the right
+  (() => { const fan = document.getElementById('fan'), n = 90, now = .42, [v] = series(11, n, [0], 6);
+    const X = i => i/(n-1)*1200, Y = i => 172 - i/n*42 + v[i]*(i/n > now ? .35 : 1) + (i/n > now ? v[Math.floor(n*now)]*.65 : 0);
+    const sd = i => 3 + Math.max(0, i/n - now)*62, idx = [...Array(n).keys()];
+    const line = pts => pts.map(([x,y],i) => (i ? 'L' : 'M') + x.toFixed(1) + ',' + y.toFixed(1)).join('');
+    fan.innerHTML = [1.6,1,.5].map(z => `<path d="${line([...idx.map(i => [X(i), Y(i)-z*sd(i)]), ...[...idx].reverse().map(i => [X(i), Y(i)+z*sd(i)])])}Z"/>`).join('')
+      + `<path class="md" d="${line(idx.map(i => [X(i), Y(i)]))}"/>`;
+    if (!reduce) fan.classList.add('draw'); })();
 
   const svg = document.getElementById('vizsvg'), VN = 80, vs = series(23, VN, [0.44, 0.36, 0.13]);
   const hungarian = root.lang === "hu";

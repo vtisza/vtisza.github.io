@@ -28,7 +28,8 @@
 <meta name="twitter:description" content="Viktor Tisza leads AI research and engineering, co-founded an AI startup that was acquired, and builds open-source forecasting used on elections worldwide. Budapest.">
 <meta name="twitter:image" content="https://www.tisza.dev/img/og.jpg">
 <meta name="twitter:image:alt" content="Viktor Tisza — AI leader, founder, and speaker based in Budapest">
-<meta name="theme-color" content="#0a0b0d">
+<meta name="theme-color" content="#fbf9f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f1f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23ff5b2e'%3EVT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -228,6 +229,7 @@
 
 <main id="main">
 <section class="hero" id="top">
+  <svg class="fan" id="fan" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="wrap">
     <div class="top">
       <div>
@@ -250,7 +252,14 @@
 <section id="about">
   <div class="wrap">
     <div class="split">
-      <h2 class="rv d1">A bit about me</h2>
+      <div>
+        <h2 class="rv d1">A bit about me</h2>
+        <ul class="facts">
+          <li class="rv d1"><b>15+</b><span>years in machine learning</span></li>
+          <li class="rv d2"><b>1</b><span>AI startup co-founded, through to acquisition</span></li>
+          <li class="rv d3"><b>3</b><span>continents with forecasts powered by Kronikas</span></li>
+        </ul>
+      </div>
       <div>
         <p class="big rv d1">I have a master’s degree in Economics from Corvinus University of Budapest and have spent more than 15 years working in machine learning.</p>
         <p class="t2 rv d2" style="margin-top:24px">My work has taken me through quantitative research, insurance, retail and enterprise software. These days I lead teams that build and evaluate generative AI products.</p>
@@ -267,21 +276,25 @@
     </div>
     <div class="bento">
       <div class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16v5M16.5 18.5h5"/></svg></span>
         <h3>Generative AI in production</h3>
         <p>LLM agents, retrieval and tool use, built with the evaluation pipelines and observability that make them safe to put in front of customers.</p>
         <div class="tags"><span>Agents</span><span>RAG</span><span>Evals</span><span>Observability</span><span>MCP</span><span>Tool use</span></div>
       </div>
       <div class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M3 16c5 0 5-11 9-11s4 11 9 11"/></svg></span>
         <h3>ML &amp; data science</h3>
         <p>Bayesian modelling, forecasting, deep learning and classical ML, chosen for the problem.</p>
         <div class="tags"><span>PyMC</span><span>Forecasting</span><span>Vision</span></div>
       </div>
       <div class="tile rv d1">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.6c2.1.8 3.5 2.7 3.5 5.4"/></svg></span>
         <h3>Building AI teams</h3>
         <p>Hiring, growing and running research and engineering teams that ship together.</p>
         <div class="tags"><span>Org design</span><span>Hiring</span><span>Coaching</span></div>
       </div>
       <div class="tile rv d2">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
         <h3>AI strategy &amp; advisory</h3>
         <p>I advise teams on which AI projects to pursue and how to measure whether they’re working.</p>
         <div class="tags"><span>Roadmaps</span><span>Governance</span><span>Advisory</span></div>
@@ -317,7 +330,7 @@
       </article>
 
       <div class="pgrid">
-        <article class="pc rv">
+        <article class="pc p-draw rv">
           <div class="art"><img src="img/draw-again.png" width="480" height="320" alt="Draw Again printable two-hand drawing exercise preview" loading="lazy" style="max-width:85%;height:auto;max-height:172px;object-fit:contain"></div>
           <div class="body">
             <span class="badge">AI-assisted · Free resource</span>
@@ -327,7 +340,7 @@
             <div class="lnks"><a class="lnk" href="https://drawagain.com/" target="_blank" rel="noopener">drawagain.com <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
           </div>
         </article>
-        <article class="pc rv">
+        <article class="pc p-iroda rv">
           <div class="art"><img src="img/iroda-bench.svg" width="100" height="100" alt="Iroda Bench logo" loading="lazy"></div>
           <div class="body">
             <span class="badge">Open source · AI benchmark</span>

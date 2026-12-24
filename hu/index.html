@@ -28,7 +28,8 @@
 <meta name="twitter:description" content="Tisza Viktor AI-kutatási és fejlesztési csapatokat vezet. Társalapítója egy később felvásárolt AI-startupnak, és nyílt forráskódú modelljét világszerte használják választási előrejelzésekhez. Budapest.">
 <meta name="twitter:image" content="https://www.tisza.dev/img/og.jpg">
 <meta name="twitter:image:alt" content="Tisza Viktor — AI-vezető, társalapító és előadó, Budapest">
-<meta name="theme-color" content="#0a0b0d">
+<meta name="theme-color" content="#fbf9f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f1f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23ff5b2e'%3EVT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -227,6 +228,7 @@
 
 <main id="main">
 <section class="hero" id="top">
+  <svg class="fan" id="fan" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="wrap">
     <div class="top">
       <div>
@@ -249,7 +251,14 @@
 <section id="about">
   <div class="wrap">
     <div class="split">
-      <h2 class="rv d1">Röviden rólam</h2>
+      <div>
+        <h2 class="rv d1">Röviden rólam</h2>
+        <ul class="facts">
+          <li class="rv d1"><b>15+</b><span>év a gépi tanulás területén</span></li>
+          <li class="rv d2"><b>1</b><span>társalapított AI-startup, a felvásárlásig</span></li>
+          <li class="rv d3"><b>3</b><span>kontinensen készül előrejelzés a Kronikassal</span></li>
+        </ul>
+      </div>
       <div>
         <p class="big rv d1">Közgazdász mesterdiplomámat a Budapesti Corvinus Egyetemen szereztem, és több mint 15 éve foglalkozom gépi tanulással.</p>
         <p class="t2 rv d2" style="margin-top:24px">Dolgoztam a kvantitatív kutatás, a biztosítás, a kiskereskedelem és a vállalati szoftverek területén. Ma generatív AI-termékeket fejlesztő és értékelő csapatokat vezetek.</p>
@@ -266,21 +275,25 @@
     </div>
     <div class="bento">
       <div class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16v5M16.5 18.5h5"/></svg></span>
         <h3>Generatív AI éles környezetben</h3>
         <p>LLM-ágenseket fejlesztek információ-visszakereséssel és eszközhasználattal. Az automatizált értékelés és a működés nyomon követése segít abban, hogy biztonságosan használhassák őket az ügyfelek.</p>
         <div class="tags"><span>Agents</span><span>RAG</span><span>Evals</span><span>Observability</span><span>MCP</span><span>Tool use</span></div>
       </div>
       <div class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M3 16c5 0 5-11 9-11s4 11 9 11"/></svg></span>
         <h3>Gépi tanulás és adattudomány</h3>
         <p>Bayes-i modellezés, előrejelzés, mélytanulás és klasszikus gépi tanulás, a feladathoz illő módszerrel.</p>
         <div class="tags"><span>PyMC</span><span>Forecasting</span><span>Vision</span></div>
       </div>
       <div class="tile rv d1">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.6c2.1.8 3.5 2.7 3.5 5.4"/></svg></span>
         <h3>AI-csapatok építése</h3>
         <p>Kutatási és fejlesztési csapatokat építek és vezetek, hogy együtt vigyék el a fejlesztéseket az éles használatig.</p>
         <div class="tags"><span>Org design</span><span>Hiring</span><span>Coaching</span></div>
       </div>
       <div class="tile rv d2">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
         <h3>AI-stratégia és tanácsadás</h3>
         <p>Abban segítek a csapatoknak, hogy mely AI-projektekbe érdemes belevágni, és hogyan mérjék az eredményeket.</p>
         <div class="tags"><span>Roadmaps</span><span>Governance</span><span>Advisory</span></div>
@@ -316,7 +329,7 @@
       </article>
 
       <div class="pgrid">
-        <article class="pc rv">
+        <article class="pc p-draw rv">
           <div class="art"><img src="../img/draw-again.png" width="480" height="320" alt="Draw Again nyomtatható kétkezes rajzgyakorlat előnézete" loading="lazy" style="max-width:85%;height:auto;max-height:172px;object-fit:contain"></div>
           <div class="body">
             <span class="badge">AI segítségével készült · Ingyenes</span>
@@ -326,7 +339,7 @@
             <div class="lnks"><a class="lnk" href="https://drawagain.com/" target="_blank" rel="noopener">drawagain.com <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
           </div>
         </article>
-        <article class="pc rv">
+        <article class="pc p-iroda rv">
           <div class="art"><img src="../img/iroda-bench.svg" width="100" height="100" alt="Iroda Bench logó" loading="lazy"></div>
           <div class="body">
             <span class="badge">Nyílt forráskód · AI-benchmark</span>
