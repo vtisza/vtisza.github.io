@@ -179,16 +179,17 @@ h2 .serif{font-weight:400;color:var(--text-2)}
 
 /* speaking */
 .talk{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
-.stage{position:relative;border-radius:24px;overflow:hidden;background:var(--surface);border:1px solid var(--line);padding:clamp(24px,3.6vw,44px);display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.stages{display:flex;flex-direction:column;gap:14px}
+.stage{flex:1 0 auto;position:relative;border-radius:24px;overflow:hidden;background:var(--surface);border:1px solid var(--line);padding:clamp(24px,3.6vw,44px);display:flex;flex-direction:column;justify-content:space-between}
 .stage .when{display:flex;gap:10px;align-items:center;color:var(--text-2);position:relative}
-.stage h3{font-size:clamp(28px,3.4vw,42px);font-weight:600;letter-spacing:-.045em;line-height:1.05;margin:56px 0 12px;position:relative;max-width:14ch}
+.stage h3{font-size:clamp(28px,3.4vw,42px);font-weight:600;letter-spacing:-.045em;line-height:1.05;margin:40px 0 12px;position:relative;max-width:14ch}
 .stage p{color:var(--text-2);position:relative;max-width:46ch}
 .topics{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.6vw,40px)}
 .topics h4{font-size:15px;font-weight:500;color:var(--text-2);margin-bottom:14px}
 .topics ul{list-style:none;padding:0}
 .topics li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:17px;font-weight:500;letter-spacing:-.015em}
 .topics li span{font-family:var(--mono);font-size:11px;color:var(--text-3)}
-@media (max-width:860px){.talk{grid-template-columns:1fr}.stage{min-height:0}.stage h3{margin-top:40px}}
+@media (max-width:860px){.talk{grid-template-columns:1fr}}
 
 
 /* contact */

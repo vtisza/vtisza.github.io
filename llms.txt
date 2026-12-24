@@ -1,0 +1,51 @@
+# Viktor Tisza
+
+> AI research and engineering leader, co-founder, advisor, and speaker based in Budapest, Hungary. Over 15 years of experience in machine learning.
+
+## Pages
+
+- [English Homepage](https://www.tisza.dev/): Bio, expertise, projects, speaking, and contact.
+- [Hungarian Homepage (Magyar)](https://www.tisza.dev/hu/): Full Hungarian version of the site.
+
+## Background
+
+- **Education**: Master's degree in Economics, Corvinus University of Budapest
+- **Experience**: 15+ years in machine learning across quantitative research, insurance, retail, and enterprise software.
+- **Startup**: Co-founded OneAdvisor.ai and served as Chief AI Officer through its acquisition by a US firm.
+- **Advisory**: AI Advisory Board member at Eulytix.
+- **Languages**: English, Hungarian
+
+## Expertise
+
+- **Generative AI in production**: LLM agents, RAG, evaluation pipelines, observability, MCP, and tool use.
+- **ML & data science**: Bayesian modelling (PyMC), forecasting, deep learning, computer vision, and classical ML.
+- **Building AI teams**: Org design, hiring, coaching, and leading research and engineering teams.
+- **AI strategy & advisory**: Roadmaps, governance, and measuring impact.
+
+## Projects
+
+- [Kronikas](https://kronikas.eu) ([GitHub](https://github.com/vtisza/kronikas)): Open-source hierarchical Bayesian election forecasting model written in Python, powering forecasts across Europe, Latin America, and the Middle East.
+- [Draw Again](https://drawagain.com/): Free multilingual workbook generator with printable exercises for drawing with both hands alongside professional rehabilitation.
+- [Iroda Bench](https://www.irodabench.hu/) ([GitHub](https://github.com/iroda-bench/iroda-bench)): Open-source benchmark evaluating AI models and agents on Hungarian office tasks (invoice lookup, quote follow-up, and more).
+- [SzázKilencvenKilenc](https://www.szazkilencvenkilenc.hu): Data-driven Hungarian election forecasts in Hungarian and English built with Kronikas (named after the 199 seats in Hungary's parliament).
+- [Tiny Grandmaster](https://github.com/vtisza/tinygrandmaster): A chess model under 1 MB trained with supervised pretraining and self-play reinforcement learning that plays without search.
+- [Kétharmad](https://www.tisza.dev/ketharmad/K%C3%A9tharmad.html): Satirical strategy card game with 162 cards and four factions, balanced by AI players over 300,000 simulated games.
+- [Chili Classifier](https://www.tisza.dev/ChiliClassifier/) ([GitHub](https://github.com/vtisza/ChiliClassifier)): Computer vision app identifying 142 chili varieties from a photo. A 48 MB ResNet-18 runs entirely in the browser via ONNX Runtime Web and WebAssembly, so photos never leave the device. 2nd place at OTDK, Hungary's national student research conference.
+
+## Earlier Experiments
+
+- [ElektoR](https://github.com/vtisza/Elektor): Simulates how different electoral rules would change a Hungarian election outcome.
+- [Game Title Evaluator](https://github.com/vtisza/game_title_evaluator): Recurrent neural network predicting a game's review score from its title alone.
+- [Rental Spyder](https://github.com/vtisza/MilanRentalSpyder): Scraping and visual analytics of the Milan and Budapest housing markets.
+
+## Speaking
+
+- **Compass AI & Tech Summit** (2026, Budapest): Forecasting an election in the open (199 and Kronikas).
+- **Berlin Campaign Conference** (2026, Berlin): When Polling Becomes a Campaign Weapon. Explaining an independent Bayesian election model for Hungary 2026 to a non-technical audience of campaigners and political professionals.
+- **Topics**: Taking GenAI to production, evaluating LLM agents, building & scaling AI teams, Bayesian forecasting & uncertainty, from AI startup to exit.
+
+## Contact
+
+- Email: vtisza@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/viktor-tisza/)
+- [GitHub](https://github.com/vtisza)
